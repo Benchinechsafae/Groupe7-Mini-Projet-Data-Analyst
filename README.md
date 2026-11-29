@@ -120,8 +120,8 @@ Le repository contient les éléments nécessaires pour consulter et reproduire 
 
 **Groupe 7 – Data Analysts**
 
-- Membre 1 : [Nom et prénom]
-- Membre 2 : [Nom et prénom]
+- Membre 1 : Bouyala Ouissam
+- Membre 2 : Benchinech Safae
 
 ## 12. Conclusion
 
