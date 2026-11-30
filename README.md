@@ -1,6 +1,5 @@
 # Groupe 7 – Mini-Projet Data Analyst
 
-|---|---|
 | **Année universitaire** | 2026 – 2027 |
 | **Établissement** | École Supérieure de Technologie d'Oujda |
 | **Filière** | IDIA2 - sec A - Groupe 1 |
