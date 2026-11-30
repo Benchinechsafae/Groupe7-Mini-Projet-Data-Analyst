@@ -52,7 +52,7 @@ Notre analyse s'est déroulée en plusieurs étapes :
 - Analyse de la répartition des diagnostics.
 - Vérification de la qualité des données.
 Figure 1 – Répartition des patientes selon le diagnostic
-figures/01_repartition.png
+https://github.com/Benchinechsafae/Groupe7-Mini-Projet-Data-Analyst/blob/main/figures/01_repartition.png
 ### 5.2 Nettoyage des données
 Certaines variables contenaient des valeurs égales à zéro qui correspondaient à des mesures médicales manquantes ou suspectes.
 
