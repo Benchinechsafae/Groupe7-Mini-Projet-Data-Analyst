@@ -146,8 +146,9 @@ Le repository contient les éléments nécessaires pour consulter et reproduire 
 
 - `README.md` : documentation générale du projet.
 - `Notebook_Pima_Diabete.ipynb` : notebook contenant le code et les analyses.
-- `rapport_final.pdf` : rapport présentant la démarche, les résultats et les recommandations.
+- `Dossier figures` : contient les figures et les graphes de notre analyses.
 - `data/` : données utilisées pour l'analyse.
+- `data_nettoyer/` : Les données après nettoyage.
 
 ## 11. Équipe de réalisation
 
