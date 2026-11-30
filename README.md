@@ -57,6 +57,8 @@ https://github.com/Benchinechsafae/Groupe7-Mini-Projet-Data-Analyst/blob/main/fi
 Certaines variables contenaient des valeurs égales à zéro qui correspondaient à des mesures médicales manquantes ou suspectes.
 
 Nous avons remplacé ces zéros par des valeurs manquantes, puis utilisé la médiane globale de chaque variable pour effectuer l'imputation.
+Figure 2 – Valeurs nulles détectées dans les variables
+https://github.com/Benchinechsafae/Groupe7-Mini-Projet-Data-Analyst/blob/main/figures/02_zeros.png
 
 ### 5.3 Analyse et comparaison
 - Comparaison des variables entre les deux groupes.
@@ -64,9 +66,16 @@ Nous avons remplacé ces zéros par des valeurs manquantes, puis utilisé la mé
 - Utilisation du test de Mann-Whitney.
 - Analyse du risque selon les tranches d'âge.
 - Utilisation du test du Khi-deux.
+Figure 3 – Comparaison des variables selon le diagnostic
+https://github.com/Benchinechsafae/Groupe7-Mini-Projet-Data-Analyst/blob/main/figures/03_comparaison.png
+Figure 4 – Matrice de corrélation
+https://github.com/Benchinechsafae/Groupe7-Mini-Projet-Data-Analyst/blob/main/figures/04_correlations.png
+https://github.com/Benchinechsafae/Groupe7-Mini-Projet-Data-Analyst/blob/main/figures/04b_matrice_correlation.png
+
 
 ### 5.4 Visualisation
 Création de graphiques pour faciliter l'interprétation des résultats et mettre en évidence les principales différences entre les groupes.
+
 
 ### 5.5 Recommandations
 Proposition d'une stratégie de prévention en deux étapes : sensibilisation générale et dépistage prioritaire des profils présentant plusieurs facteurs de risque.
@@ -91,6 +100,15 @@ L'analyse a permis de mettre en évidence plusieurs résultats :
 - L'IMC et l'âge présentent également des associations avec le diabète.
 - Le taux de diabète passe de 21,6 % chez les femmes âgées de 21 à 30 ans à 48,4 % chez celles âgées de 31 à 40 ans.
 - Le cumul de plusieurs facteurs est associé à une proportion plus élevée de diabète.
+
+Figure 5 – Taux de diabète selon les tranches d'âge
+https://github.com/Benchinechsafae/Groupe7-Mini-Projet-Data-Analyst/blob/main/figures/05_age.png
+
+Figure 6 – Relation entre l'IMC, le glucose  et le diagnostic
+https://github.com/Benchinechsafae/Groupe7-Mini-Projet-Data-Analyst/blob/main/figures/06_profils.png
+
+Figure 7 – Comparaison des profils à risque
+https://github.com/Benchinechsafae/Groupe7-Mini-Projet-Data-Analyst/blob/main/figures/07_profils_cibles.png
 
 ## 8. Recommandations
 
