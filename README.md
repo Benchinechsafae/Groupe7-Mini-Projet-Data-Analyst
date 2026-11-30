@@ -1,5 +1,15 @@
 # Groupe 7 – Mini-Projet Data Analyst
 
+|---|---|
+| **Année universitaire** | 2026 – 2027 |
+| **Établissement** | École Supérieure de Technologie d'Oujda |
+| **Filière** | IDIA2 - sec A - Groupe 1 |
+| **Module** | Analyse des données et visualisation avec python |
+| **Intitulé du projet** | Analyse exploratoire du Pima Indians Diabetes Database |
+| **Groupe** | Groupe 7 |
+| **Réalisé par** | BOUYALA Ouissam – BENCHINECH Safae|
+| **Demandé par** | Pr. TAHA-AMINE MIRI |
+
 ## 1. Présentation du projet
 
 Ce mini-projet s'inscrit dans le domaine de l'analyse des données appliquée à la santé publique. Il porte sur l'étude des facteurs de risque du diabète chez les femmes à partir de la **Pima Indians Diabetes Database**.
